@@ -1,0 +1,38 @@
+/* VERDANT ACRES — style.css
+   The page chrome around the canvas: a deep green frame, centred stage,
+   nothing else. The game itself is drawn on the canvas. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #22391f;
+  min-height: 100vh;
+}
+
+#stage {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  background: #bfe8a8;
+}
+
+#fallback {
+  max-width: 640px;
+  color: #d7e9d0;
+  font: 15px/1.5 system-ui, sans-serif;
+  text-align: center;
+}
